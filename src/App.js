@@ -63,9 +63,6 @@ function App() {
 
   return (
     <div className="App">
-      <h1 className="text-center text-2xl font-bold my-4">
-        🎵 React Music Player
-      </h1>
       <Player
         track={playlist[currentTrackIndex]}
         isPlaying={isPlaying}
